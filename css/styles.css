@@ -2,17 +2,27 @@
    TOKENS
    ============================================ */
 :root {
+  /* Verde sage — cor primária */
+  --color-sage:         #7A9E8C;
+  --color-sage-dark:    #5A7D6A;
+  --color-sage-deeper:  #3D6152;
+  --color-sage-light:   #A8C4B8;
+  --color-sage-pale:    #D8EAE3;
+
+  /* Bronze — cor de destaque/acento */
   --color-bronze:       #B8935A;
   --color-bronze-dark:  #9A7848;
   --color-bronze-light: #D4B08A;
-  --color-bg:           #F7F5F2;
-  --color-bg-alt:       #EDEAE5;
-  --color-dark:         #1C1B19;
-  --color-dark-80:      #2C2B28;
-  --color-mid:          #6B6660;
-  --color-light:        #F0EDE8;
+
+  /* Neutros */
+  --color-bg:           #F3F6F4;
+  --color-bg-alt:       #E6EEEA;
+  --color-dark:         #1A2820;
+  --color-dark-80:      #253D31;
+  --color-mid:          #5A6960;
+  --color-light:        #EAF0EC;
   --color-white:        #FFFFFF;
-  --color-blue-light:   #E8ECF0;
+  --color-blue-light:   #D8EAE3;
 
   --font-display: 'Cormorant Garamond', Georgia, serif;
   --font-body:    'Montserrat', system-ui, sans-serif;
@@ -74,12 +84,12 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-weight: 600;
   letter-spacing: .2em;
   text-transform: uppercase;
-  color: var(--color-bronze);
+  color: var(--color-sage);
   margin-bottom: 12px;
   display: block;
 }
 
-.section__eyebrow--light { color: var(--color-bronze-light); }
+.section__eyebrow--light { color: var(--color-sage-light); }
 
 .section__title {
   font-family: var(--font-display);
@@ -117,14 +127,14 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 
 .btn--primary {
-  background: var(--color-bronze);
+  background: var(--color-sage);
   color: var(--color-white);
-  box-shadow: 0 4px 20px rgba(184,147,90,.3);
+  box-shadow: 0 4px 20px rgba(122,158,140,.35);
 }
 .btn--primary:hover {
-  background: var(--color-bronze-dark);
+  background: var(--color-sage-dark);
   transform: translateY(-2px);
-  box-shadow: 0 6px 24px rgba(184,147,90,.4);
+  box-shadow: 0 6px 24px rgba(122,158,140,.45);
 }
 
 .btn--outline {
@@ -151,7 +161,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 
 .header.scrolled {
-  background: rgba(247,245,242,.96);
+  background: rgba(243,246,244,.97);
   backdrop-filter: blur(12px);
   box-shadow: var(--shadow-sm);
   padding: 0;
@@ -188,7 +198,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 
 .header.scrolled .nav__logo-name { color: var(--color-dark); }
-.header.scrolled .nav__logo-title { color: var(--color-bronze); }
+.header.scrolled .nav__logo-title { color: var(--color-sage); }
 
 .nav__menu {
   display: flex;
@@ -210,7 +220,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   position: absolute;
   bottom: -4px; left: 0; right: 0;
   height: 1px;
-  background: var(--color-bronze);
+  background: var(--color-sage-light);
   transform: scaleX(0);
   transition: transform var(--transition);
   transform-origin: left;
@@ -223,14 +233,14 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .header.scrolled .nav__link:hover { color: var(--color-dark); }
 
 .nav__link--cta {
-  background: var(--color-bronze);
+  background: var(--color-sage);
   color: var(--color-white) !important;
   padding: 10px 24px;
   border-radius: var(--radius-full);
   font-weight: 600;
 }
 .nav__link--cta::after { display: none; }
-.nav__link--cta:hover { background: var(--color-bronze-dark); transform: translateY(-1px); }
+.nav__link--cta:hover { background: var(--color-sage-dark); transform: translateY(-1px); }
 
 .nav__toggle {
   display: none;
@@ -258,7 +268,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   min-height: 100vh;
   display: flex;
   align-items: center;
-  background: linear-gradient(135deg, #2C2520 0%, #3D3028 40%, #4A3C32 70%, #3A2E26 100%);
+  background: linear-gradient(135deg, #1A2820 0%, #243830 40%, #2E4A3C 70%, #1E3228 100%);
   overflow: hidden;
 }
 
@@ -266,13 +276,13 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   content: '';
   position: absolute;
   inset: 0;
-  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23B8935A' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%237A9E8C' fill-opacity='0.06'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
 }
 
 .hero__overlay {
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at 70% 50%, rgba(184,147,90,.15) 0%, transparent 60%);
+  background: radial-gradient(ellipse at 70% 50%, rgba(122,158,140,.18) 0%, transparent 60%);
 }
 
 .hero__content {
@@ -288,7 +298,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-weight: 400;
   letter-spacing: .25em;
   text-transform: uppercase;
-  color: var(--color-bronze-light);
+  color: var(--color-sage-pale);
   margin-bottom: 16px;
 }
 
@@ -305,7 +315,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .hero__divider {
   width: 60px;
   height: 2px;
-  background: linear-gradient(90deg, var(--color-bronze), var(--color-bronze-light));
+  background: linear-gradient(90deg, var(--color-sage), var(--color-sage-pale));
   margin-bottom: 16px;
 }
 
@@ -315,7 +325,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-weight: 500;
   letter-spacing: .2em;
   text-transform: uppercase;
-  color: var(--color-bronze-light);
+  color: var(--color-sage-light);
   margin-bottom: 32px;
 }
 
@@ -441,7 +451,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 
 .about__text em {
-  color: var(--color-bronze-dark);
+  color: var(--color-sage-dark);
   font-style: italic;
   font-family: var(--font-display);
   font-size: 1.05em;
@@ -484,10 +494,10 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   width: 48px;
   height: 48px;
   margin-bottom: 24px;
-  color: var(--color-bronze);
+  color: var(--color-sage);
 }
 
-.education__block--highlight .education__icon { color: var(--color-bronze-light); }
+.education__block--highlight .education__icon { color: var(--color-sage-light); }
 
 .education__icon svg { width: 100%; height: 100%; }
 
@@ -561,7 +571,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   position: absolute;
   top: 0; left: 0; right: 0;
   height: 3px;
-  background: linear-gradient(90deg, var(--color-bronze), var(--color-bronze-light));
+  background: linear-gradient(90deg, var(--color-sage-dark), var(--color-sage-light));
   opacity: 0;
   transition: opacity var(--transition);
 }
@@ -575,7 +585,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .services__card:hover::before { opacity: 1; }
 
 .services__card--featured {
-  background: linear-gradient(135deg, var(--color-dark) 0%, #2A2220 100%);
+  background: linear-gradient(135deg, var(--color-dark) 0%, var(--color-sage-deeper) 100%);
   border-color: transparent;
   color: var(--color-white);
 }
@@ -586,10 +596,10 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   width: 44px;
   height: 44px;
   margin-bottom: 24px;
-  color: var(--color-bronze);
+  color: var(--color-sage);
 }
 
-.services__card--featured .services__card-icon { color: var(--color-bronze-light); }
+.services__card--featured .services__card-icon { color: var(--color-sage-light); }
 .services__card-icon svg { width: 100%; height: 100%; }
 
 .services__card-title {
@@ -628,19 +638,19 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   content: '—';
   position: absolute;
   left: 0;
-  color: var(--color-bronze);
+  color: var(--color-sage);
   font-size: .7rem;
 }
 
 .services__card--featured .services__card-list li { color: rgba(255,255,255,.6); }
-.services__card--featured .services__card-list li::before { color: var(--color-bronze-light); }
+.services__card--featured .services__card-list li::before { color: var(--color-sage-light); }
 
 /* ============================================
    PHILOSOPHY
    ============================================ */
 .philosophy {
   padding: 120px 0;
-  background: linear-gradient(135deg, var(--color-dark) 0%, #2A2220 100%);
+  background: linear-gradient(135deg, var(--color-dark) 0%, var(--color-sage-deeper) 100%);
   position: relative;
   overflow: hidden;
 }
@@ -651,7 +661,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   top: -100px; right: -100px;
   width: 500px; height: 500px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(184,147,90,.1) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(122,158,140,.15) 0%, transparent 70%);
   pointer-events: none;
 }
 
@@ -677,8 +687,8 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-family: var(--font-display);
   font-size: 2.5rem;
   font-weight: 300;
-  color: var(--color-bronze);
-  opacity: .5;
+  color: var(--color-sage-light);
+  opacity: .6;
   line-height: 1;
   flex-shrink: 0;
   min-width: 48px;
@@ -694,7 +704,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 
 .philosophy__belief p strong {
-  color: var(--color-bronze-light);
+  color: var(--color-sage-pale);
   font-weight: 500;
 }
 
@@ -711,7 +721,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, #3A2E26, #4A3C32);
+  background: linear-gradient(135deg, #243830, #3D6152);
   color: rgba(255,255,255,.3);
   font-size: .875rem;
   letter-spacing: .1em;
@@ -722,7 +732,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
    ============================================ */
 .cta-banner {
   padding: 100px 0;
-  background: linear-gradient(135deg, var(--color-bronze) 0%, var(--color-bronze-dark) 100%);
+  background: linear-gradient(135deg, var(--color-sage-dark) 0%, var(--color-sage-deeper) 100%);
   position: relative;
   overflow: hidden;
 }
@@ -798,7 +808,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .contact__channel:hover {
   transform: translateX(6px);
   box-shadow: var(--shadow-md);
-  border-color: var(--color-bronze-light);
+  border-color: var(--color-sage-light);
 }
 
 .contact__channel-icon {
@@ -881,8 +891,8 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .form__input::placeholder { color: #B5B0AB; }
 
 .form__input:focus {
-  border-color: var(--color-bronze);
-  box-shadow: 0 0 0 3px rgba(184,147,90,.1);
+  border-color: var(--color-sage);
+  box-shadow: 0 0 0 3px rgba(122,158,140,.12);
   background: var(--color-white);
 }
 
@@ -957,7 +967,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-size: .75rem;
   letter-spacing: .15em;
   text-transform: uppercase;
-  color: var(--color-bronze);
+  color: var(--color-sage);
   margin-bottom: 6px;
 }
 
@@ -975,7 +985,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   transition: color var(--transition);
 }
 
-.footer__nav a:hover { color: var(--color-bronze-light); }
+.footer__nav a:hover { color: var(--color-sage-light); }
 
 .footer__social {
   display: flex;
@@ -987,7 +997,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   transition: color var(--transition);
 }
 
-.footer__social a:hover { color: var(--color-bronze); }
+.footer__social a:hover { color: var(--color-sage); }
 
 .footer__bottom {
   padding: 24px;
