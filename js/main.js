@@ -120,7 +120,7 @@ if (contactForm) {
     );
 
     // Replace with actual WhatsApp number
-    const waNumber = '5519000000000';
+    const waNumber = '5519999371794';
     window.open(`https://wa.me/${waNumber}?text=${text}`, '_blank');
 
     contactForm.classList.add('submitted');
